@@ -1,11 +1,12 @@
 Aora - AI Video Sharing App
 Tutorial project from javascript mastery youtube channel, hand typed every line watching video from start to deployment
+
+**Personal recommendation:** If you're planning to build a mobile app or anything other than a website, DON'T USE JAVASCRIPT! Use the native language for your target platform. JavaScript is still used to build cross-platform mobile apps, including this React Native project, so this is a preference—not a factual claim that JavaScript is obsolete outside websites.
+
 Welcome to Aora, an AI video sharing app built with cutting-edge technologies to provide a seamless and engaging user experience. This project demonstrates my skills as a software developer, showcasing my ability to integrate various technologies and create a functional, user-friendly application.
 
 use this link to install it on your device
 https://expo.dev/accounts/timmy26/projects/AI-Video-Sharing-App/builds/1a57af22-9f25-44f9-a2b7-4fd79d8a0b15
-
-![alt text](installQRCode.png)
 
 Tech Stack
 React Native: For building the mobile application.
